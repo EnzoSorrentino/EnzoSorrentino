@@ -47,18 +47,6 @@ Desenvolvedor(a) apaixonado(a) por transformar ideias em produtos úteis, rápid
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=EnzoSorrentino&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnzoSorrentino&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=nzoSorrentino&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
 
 ## 🚀 Projetos em destaque
 
