@@ -52,7 +52,7 @@ Desenvolvedor(a) apaixonado(a) por transformar ideias em produtos úteis, rápid
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [Projeto 1](https://github.com/EnzoSorrentino/OrbitBar) | Barra de tarefas do windows reescrita em rust | Rust · PowerShell |
+| [Orbit Bar](https://github.com/EnzoSorrentino/OrbitBar) | Barra de tarefas do windows reescrita em rust | Rust · PowerShell |
 
 
 ## 🤝 Vamos conversar?
